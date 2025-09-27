@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login / Register / Logout</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Sadə Login / Register Tətbiqi</h1>
+
+      <section id="auth-forms" class="card">
+        <div class="tabs">
+          <button id="tab-login" class="tab active">Giriş</button>
+          <button id="tab-register" class="tab">Qeydiyyat</button>
+        </div>
+
+        <form id="login-form" class="form active" novalidate>
+          <label
+            >Username or Email
+            <input
+              id="login-identifier"
+              type="text"
+              required
+              placeholder="İstifadəçi adı və ya e-poçt"
+            />
+          </label>
+          <label
+            >Password
+            <input
+              id="login-password"
+              type="password"
+              minlength="8"
+              required
+              placeholder="Şifrə"
+            />
+          </label>
+          <div class="form-actions">
+            <button type="submit">Daxil ol</button>
+          </div>
+          <p class="message" id="login-message"></p>
+        </form>
+
+        <form id="register-form" class="form" novalidate>
+          <label
+            >Username
+            <input
+              id="reg-username"
+              type="text"
+              required
+              placeholder="Minimum 3, maksimum 20 simvol"
+            />
+          </label>
+          <label
+            >Email
+            <input
+              id="reg-email"
+              type="email"
+              required
+              placeholder="user@example.com"
+            />
+          </label>
+          <label
+            >Password
+            <input
+              id="reg-password"
+              type="password"
+              minlength="8"
+              required
+              placeholder="Minimum 8 simvol"
+            />
+          </label>
+          <label
+            >Confirm Password
+            <input
+              id="reg-password-confirm"
+              type="password"
+              minlength="8"
+              required
+              placeholder="Şifrəni təsdiq edin"
+            />
+          </label>
+          <div class="form-actions">
+            <button type="submit">Qeydiyyatdan keç</button>
+          </div>
+          <p class="message" id="register-message"></p>
+        </form>
+      </section>
+
+      <section id="dashboard" class="card hidden">
+        <h2>Xoş gəlmisiniz, <span id="dash-username"></span>!</h2>
+        <p>
+          Sistemdə qeydiyyatda olan e-poçt: <strong id="dash-email"></strong>
+        </p>
+        <div class="form-actions">
+          <button id="logout-btn">Çıxış</button>
+        </div>
+      </section>
+
+      <footer class="note">
+        <small
+          >Bu tətbiq yalnız tədris məqsədlidir — server tərəfli yoxlamalar əlavə
+          edildikdə daha təhlükəsiz olar.</small
+        >
+      </footer>
+    </main>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
